@@ -8,11 +8,10 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Storage auf Server für Stateful. 
 * Beginn implementation wenn erster Teil fertig.
 
-## 19.10.2021
-
 ## 26.10.2021
 
-## 02.11.2021
+
+## 09.11.2021
 
 ## ...
 Kosten pro Spiel / Spieler ausrechnen
