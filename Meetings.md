@@ -9,6 +9,10 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Beginn implementation wenn erster Teil fertig.
 
 ## 26.10.2021
+* Storage fertig implementieren (E)
+* Verschiedene Storage Optionen testen & im Wiki dokumentieren (E)
+* Local App mit visueller Darstellung programmieren (R)
+* Das Game auf Azure programmieren (zuerst ohne Bombe)
 
 
 ## 09.11.2021
