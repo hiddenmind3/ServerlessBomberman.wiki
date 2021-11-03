@@ -14,6 +14,11 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Local App mit visueller Darstellung programmieren (R)
 * Das Game auf Azure programmieren (zuerst ohne Bombe)
 
+## 03.11.2021
+* Game auf Azure implementieren (E)
+* Local Game Communication anpassen (R)
+* Wiki Dokumentieren
+
 
 ## 09.11.2021
 
