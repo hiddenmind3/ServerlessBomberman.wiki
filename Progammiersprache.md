@@ -1,6 +1,6 @@
 ### Optionen
 - Java
- - Pro: Viel Erfahrung
+  - Pro: Viel Erfahrung
     + Azure bietet Unterstützung für Java Code
     - Azure bietet nicht alle Serverless Features für Java Code an
     - Weniger online Hilfsmittel zu Azure
