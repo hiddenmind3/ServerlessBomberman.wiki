@@ -8,5 +8,26 @@ In dieser Projektarbeit soll deshalb ein prototypisches Echtzeit-Spiel entwickel
 Für diese PA ist eine Zweitbetreuung durch Jesse Donklervliet vorgesehen, der bereits Minecraft-Spiele auf serverlosen Architekturen untersucht hat und dadurch wertvolle Hinweise geben kann. https://atlarge-research.com/opencraft
 
 ## Funktion
+
 ### Grundidee
 Der Auftrag gibt vor das es ein Echtzeitspiel sein soll und wir haben uns dazu entschieden ein 2 Spieler Game zu machen. Wir haben uns vorgenommen eine Art von Bomberman zu erstellen. Als erster Schritt jedoch soll nur einmal die möglichkeit bestehen das 2 Spieler zusammen sich auf der Map bewegen können.
+
+### Spielablauf
+Die Spieler sind in einem labyrinthartigem Spielfeld mit vielen Wänden. Jeder Spieler kann sich in 4 Richtungen bewegen und Bomben legen. Bomben explodieren nach gewisser Zeit. Wände im Explosionsumkreis werden zerstört und Spieler werden geschadet. Das Spiel ist vorbei sobald nur noch ein Spieler am leben ist.  
+Ein grosser Fokus dieser Arbeit ist die Latenz des Spiels zu verringern. Genäuere Informationen dazu finden sie im folgenden Abschnitt 'Optimisierung'.
+  
+## Optimisierung
+
+### Menge an Daten übertragen
+Statt jederzeit die ganze Map zu Übertragen kann auch nur ein ausschnitt Übertragen werden.
+
+![](https://github.com/hiddenmind3/ServerlessGame/blob/main/Optimisierung.png)
+
+### Caching
+Zudem soll auch nicht alles sofort in und aus der DB geschrieben werden da dies eine sehr teure operation ist. Es soll alles in der Funktion gespeichert werden und erst wenn diese keine Daten mehr hat soll auf die DB zugegriffen werden.
+
+### Lokale veränderungen
+Statt jede Aktion direkt zu dem Server zu schicken kann man auch Aktionen zusammenfassen so lange sie nicht den/die Mitspieler beeinflussen.
+
+### Gamestate mit Request schicken
+Um die Anzahl der Datenbank zugriffe zu senken kann man den aktuellen Zustand des Boards zu schicken und dann mit den Informationen des/der anderen Mitspieler zusammenzuführen.
