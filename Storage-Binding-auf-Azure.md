@@ -18,7 +18,10 @@
     +Das Spielfeld aktualisieren & zurückgeben ist in der gleichen Funktion möglich  
     -Sehr langsam (w/o Warm-up: 777ms, w/ Warm-up: 652ms)  
     -Benutzt mehrere Funktionsaufrufe pro Anfrage des Users (Funktion mit Http-Trigger & Funktion mit Orchestration-Trigger)  
-  
+   
+#### Storage Binding Vergleich
+<img src="https://github.com/hiddenmind3/ServerlessGame/blob/main/StorageBindingTime.png" alt="Storage Binding Graph Alt Text" width="500"/>
+
 ### Resultat
 - Durable Entities  
     - Da wir mit durable Entities nicht in derselben Funktion das Spielfeld aktualisieren & zurückgeben können, werden diese in zwei verschiendene Funktionen aufgeteilt. Die Aktualisierungs-Funktion wird bei jedem Spieler-Input aufgerufen (z.B 1 Mal pro Sekunde). Die Spielstatus-Funktion wird mehrmals in der Sekunde aufgerufen (z.B 10 Mal pro Sekunde). Damit erhalten die Spieler die Updates ihrer Gegenspieler schneller, da nicht nur bei jedem Spieler-Input nach dem Spielstand gefragt wird, sondern mehrmals in der Sekunde.
