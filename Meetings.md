@@ -19,8 +19,16 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Local Game Communication anpassen (R)
 * Wiki Dokumentieren
 
-
 ## 09.11.2021
+
+## 16.11.2021
+* Auf LocalApp GameKey & PlayerName eingeben können (R)
+* Bombe implementieren (E)
+* Bombe auf LocalApp (R)
+* Remove Player Funktion (diese beim LocalApp schliessen ausführen) (E)
+* BUG: 2nd Player only visible when move (R)
+* Tests: 2 Players, Bombe (E)
+* Game bool isPlaying / Button to see if all Players are ready / Players cant join when isPlaying==true
 
 ## ...
 Kosten pro Spiel / Spieler ausrechnen
