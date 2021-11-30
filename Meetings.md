@@ -35,7 +35,9 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Graphik verbessern (R) (Animation)
 * Limitierte Anzahl Bomben (E)
 * Bombe 2 Flelder weit explodieren (E)
+* Bombe explodiert andere Bomben (E)
 * Tests für Latenz (E)
+* Refactoring (R/E)
 
 
 ## ...
