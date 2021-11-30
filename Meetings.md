@@ -26,12 +26,23 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Bombe implementieren (E)
 * Bombe auf LocalApp (R)
 * Remove Player Funktion (diese beim LocalApp schliessen ausführen) (E)
-* BUG: 2nd Player only visible when move (R)
 * Tests: 2 Players, Bombe (E)
-* Game bool isPlaying / Button to see if all Players are ready / Players cant join when isPlaying==true
+
+## 30.11.2021
+* Remove Player when close LocalApp (R)
+* BUG: 2nd Player only visible when move (R/E)
+* Beginn Doku/Bericht (E/R) (Kosten pro Spiel / Spieler ausrechnen)
+* Graphik verbessern (R) (Animation)
+* Limitierte Anzahl Bomben (E)
+* Bombe 2 Flelder weit explodieren (E)
+* Tests für Latenz (E)
+
 
 ## ...
-Kosten pro Spiel / Spieler ausrechnen
+* Game bool isPlaying / Button to see if all Players are ready / Players cant join when isPlaying==true
+* Neue Maps (Map creator)
+* Bombe ausbreiten
+* Animation
 
 # Anderes
 Meetings alle 2 Wochen vor Ort
