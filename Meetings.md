@@ -34,6 +34,7 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * Beginn Doku/Bericht (E/R) (Kosten pro Spiel / Spieler ausrechnen)
 * Graphik verbessern (R) (Animation)
 * Tests für Latenz (E)
+* Add ping to LocalApp (E)
 * Refactoring (R/E)
 
 ## 14.12.2021
