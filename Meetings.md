@@ -40,7 +40,8 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 ## 14.12.2021
 * BUG: Delay anzeige (E)
 * BUG: null Exception when starting Game quickly (R)
-* BUG: closing LoginForm opens Game
+* BUG: closing LoginForm opens Game (R)
+* BUG: resize Window (R)
 * Doku/Bericht (E/R)
   * 1.3 Konkurrenzanalyse (R)
   * 2.1.5 Game (E)
@@ -49,7 +50,7 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
   * 4.1 Code / 4.3 Logging (R)
   * 4.2 Testkonzept (E)
   * 5.1 Einschränkungen (E)
-  * 5.2 Preisanalyse (R)
+  * 5.2 Preisanalyse (E)
   * 5.3 Nächste Schritte (R)
   * 5.4 Fazit (E/R)
 
