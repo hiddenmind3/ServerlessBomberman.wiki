@@ -33,11 +33,29 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 * BUG: 2nd Player only visible when move (R/E)
 * Beginn Doku/Bericht (E/R) (Kosten pro Spiel / Spieler ausrechnen)
 * Graphik verbessern (R) (Animation)
+* Tests für Latenz (E)
+* Refactoring (R/E)
+
+## 14.12.2021
+* BUG: Delay anzeige (E)
+* BUG: null Exception when starting Game quickly (R)
+* Doku/Bericht (E/R)
+  * 1.3 Konkurrenzanalyse (R)
+  * 2.1.5 Game (E)
+  * 2.2 Lokale App (R)
+  * 3.3 Architektur Entscheidungen (E)
+  * 4.1 Code / 4.3 Logging (R)
+  * 4.2 Testkonzept (E)
+  * 5.1 Einschränkungen (E)
+  * 5.2 Preisanalyse (R)
+  * 5.3 Nächste Schritte (R)
+  * 5.4 Fazit (E/R)
+
+IF TIME ALLOWS:
 * Limitierte Anzahl Bomben (E)
 * Bombe 2 Flelder weit explodieren (E)
 * Bombe explodiert andere Bomben (E)
-* Tests für Latenz (E)
-* Refactoring (R/E)
+
 
 
 ## ...
