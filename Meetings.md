@@ -40,6 +40,7 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 ## 14.12.2021
 * BUG: Delay anzeige (E)
 * BUG: null Exception when starting Game quickly (R)
+* BUG: closing LoginForm opens Game
 * Doku/Bericht (E/R)
   * 1.3 Konkurrenzanalyse (R)
   * 2.1.5 Game (E)
