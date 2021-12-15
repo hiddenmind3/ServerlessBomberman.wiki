@@ -55,6 +55,8 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
   * 5.4 Fazit (E/R)
 * Export from VS
 
+
+
 IF TIME ALLOWS:
 * Limitierte Anzahl Bomben (E)
 * Bombe 2 Flelder weit explodieren (E)
